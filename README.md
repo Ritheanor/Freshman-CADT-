@@ -20,11 +20,11 @@ Throughout my Digital Literacy and AI course, I have gained knowledge and develo
 
 ## Tools I used
 During my learning journey, I explored and used different digital tools to support my learning and productivity.
-• ChatGPT: For learning, brainstorming, explanations, and AI-assisted tasks.
-• Perplexity AI: For researching topics and finding information with sources.
-• Google: For searching information and exploring online resources.
-• GitHub: For managing, organizing, and sharing projects.
-• Microsoft Office: For creating documents, presentations, and organizing information.
+- ChatGPT: For learning, brainstorming, explanations, and AI-assisted tasks.
+- Perplexity AI: For researching topics and finding information with sources.
+- Google: For searching information and exploring online resources.
+- GitHub: For managing, organizing, and sharing projects.
+- Microsoft Office: For creating documents, presentations, and organizing information.
 
 ## Contact
 I am always open to learning opportunities, academic collaboration, technology projects, and connecting with people who share similar interests.
