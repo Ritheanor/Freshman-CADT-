@@ -10,13 +10,13 @@ Through this course, I aim to improve my digital literacy, understand artificial
 ## what i learned    
 My academic interests include:
 Throughout my Digital Literacy and AI course, I have gained knowledge and developed skills in several areas:
-• Digital Literacy: Understanding how to use digital technology effectively and responsibly.
-• Artificial Intelligence: Learning about AI concepts, applications, benefits, and limitations.
-• AI Prompting: Writing clear and effective prompts to communicate with AI tools.
-• Information Evaluation: Checking the accuracy and reliability of online information.
-• Fact-Checking: Verifying AI-generated information using credible sources and evidence.
-• Digital Safety: Understanding online privacy, cybersecurity, and responsible technology use.
-• Critical Thinking: Analyzing information and making informed decisions when using digital tools.
+- Digital Literacy: Understanding how to use digital technology effectively and responsibly.
+- Artificial Intelligence: Learning about AI concepts, applications, benefits, and limitations.
+- AI Prompting: Writing clear and effective prompts to communicate with AI tools.
+- Information Evaluation: Checking the accuracy and reliability of online information.
+- Fact-Checking: Verifying AI-generated information using credible sources and evidence.
+- Digital Safety: Understanding online privacy, cybersecurity, and responsible technology use.
+- Critical Thinking: Analyzing information and making informed decisions when using digital tools.
 
 ## Tools I used
 During my learning journey, I explored and used different digital tools to support my learning and productivity.
