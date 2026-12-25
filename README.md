@@ -7,7 +7,7 @@ I am passionate about technology, mathematics, and continuous learning. As a fre
 logical thinking, and problem-solving while exploring new opportunities in the technology field.
 Academic Interests
 
-## what i learned 
+## what i learned    
 My academic interests include:
 • Linear Algebra – My favorite subject, especially matrices, vectors, determinants, eigenvalues, and matrix diagonalization.
 • Programming and Software Development
