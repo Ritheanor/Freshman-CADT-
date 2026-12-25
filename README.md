@@ -29,7 +29,12 @@ During my learning journey, I explored and used different digital tools to suppo
 ## Contact
 I am always open to learning opportunities, academic collaboration, technology projects, and connecting with people who share similar interests.
 
-* GitHub: [Tat Ritheanor]
-* LinkedIn: []
+* GitHub: [Tat Ritheanor](Tat Ritheanor)
+* TelegramIn: [](https://t.me/Tatritheanor)
 * Location: Phnom Penh, Cambodia
 * University: Cambodia Academy of Digital Technology (CADT)
+
+## My Goals 
+My goal is to become a skilled and responsible technology professional by continuously improving my digital knowledge and technical abilities.
+- Improve my digital literacy and AI knowledge.
+- Develop effective AI prompting and research skills.
