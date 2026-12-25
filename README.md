@@ -29,9 +29,7 @@ During my learning journey, I explored and used different digital tools to suppo
 ## Contact
 I am always open to learning opportunities, academic collaboration, technology projects, and connecting with people who share similar interests.
 
-* Email: [tatritheanor3209@gmail.com]
 * GitHub: [Tat Ritheanor]
 * LinkedIn: []
-* My Phone Number: [0965216490]
 * Location: Phnom Penh, Cambodia
 * University: Cambodia Academy of Digital Technology (CADT)
