@@ -29,8 +29,8 @@ During my learning journey, I explored and used different digital tools to suppo
 ## Contact
 I am always open to learning opportunities, academic collaboration, technology projects, and connecting with people who share similar interests.
 
-* GitHub: [Tat Ritheanor](Tat Ritheanor)
-* TelegramIn: [](https://t.me/Tatritheanor)
+* GitHub: [Tat Ritheanor]
+* TelegramIn: [Ritheanor](https://t.me/Tatritheanor)
 * Location: Phnom Penh, Cambodia
 * University: Cambodia Academy of Digital Technology (CADT)
 
