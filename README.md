@@ -1,5 +1,3 @@
-# Freshman-CADT-
- # My Linear Agebra  Portfolio 
 
 ## about me 
  # Hello! My name is Tat Ritheanor, and I am a First-Year University Student (Freshman) at the Cambodia Academy of Digital Technology (CADT).
