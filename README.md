@@ -32,5 +32,6 @@ I am always open to learning opportunities, academic collaboration, technology p
 * Email: [tatritheanor3209@gmail.com]
 * GitHub: [Tat Ritheanor]
 * LinkedIn: []
+* My Phone Number: [0965216490]
 * Location: Phnom Penh, Cambodia
 * University: Cambodia Academy of Digital Technology (CADT)
