@@ -1,7 +1,7 @@
-# My Digital Literacy and Ai
+# My Digital Literacy and Ai Por 
 
 ## about me 
- # Hello! My name is Tat Ritheanor, and I am a First-Year University Student (Freshman) at the Cambodia Academy of Digital Technology (CADT).
+Hello! My name is Tat Ritheanor, and I am a First-Year University Student (Freshman) at the Cambodia Academy of Digital Technology (CADT).
 I am interested in technology, artificial intelligence, and digital innovation. I enjoy exploring new digital tools, developing my technical skills, 
 and learning how technology can solve real-world problems.
 Through this course, I aim to improve my digital literacy, understand artificial intelligence, and become a responsible and effective technology user.
