@@ -26,6 +26,6 @@ I am always open to learning opportunities, academic collaboration, technology p
 
 * Email: [tatritheanor3209@gmail.com]
 * GitHub: [Tat Ritheanor]
-* LinkedIn: [Your LinkedIn Profile]
+* LinkedIn: []
 * Location: Phnom Penh, Cambodia
 * University: Cambodia Academy of Digital Technology (CADT)
